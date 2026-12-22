@@ -1,3 +1,6 @@
+import couplePortraitOne from '../assets/images/couple_exact_outfits_one_1797949015865.jpg';
+import couplePortraitTwo from '../assets/images/couple_exact_outfits_two_1797949015523.jpg';
+
 export type PhotoCategory = 'all' | 'couple' | 'bride' | 'groom';
 
 export interface CouplePhoto {
@@ -86,14 +89,14 @@ export const COUPLE_VIDEOS: CoupleVideo[] = [
 export const COUPLE_PORTRAITS: CouplePhoto[] = [
   {
     id: 'couple-exact-one',
-    src: '/src/assets/images/couple_exact_outfits_one_1797949015865.jpg',
+    src: couplePortraitOne,
     alt: 'Portrait de couple de Barra Diallo et Nogaye Diop',
     category: 'couple',
     objectPosition: '50% 18%',
   },
   {
     id: 'couple-exact-two',
-    src: '/src/assets/images/couple_exact_outfits_two_1797949015523.jpg',
+    src: couplePortraitTwo,
     alt: 'Portrait de couple de Barra Diallo et Nogaye Diop',
     category: 'couple',
     objectPosition: '50% 18%',
