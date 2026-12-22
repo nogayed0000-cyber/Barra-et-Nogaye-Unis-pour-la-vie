@@ -1,0 +1,6 @@
+{
+  "name": "Elle & Lui — Mariage",
+  "description": "Page unique élégante dédiée aux mariés : galerie photo éditoriale, programme de la journée, livre d'or et confirmation de présence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
